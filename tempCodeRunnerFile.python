@@ -1,0 +1,23 @@
+def chatbot():
+    print("Bot: Hey! I'm here to chat. Type 'exit' to stop.")
+
+    while True:
+        user = input("You: ").lower()
+
+        if user == "hi" or user == "hello":
+            print("Bot: Hello! Nice to meet you 😊")
+        elif user == "how are you":
+            print("Bot: I'm doing great! How about you?")
+        elif user == "what is your name":
+            print("Bot: You can call me SmartBot 🤖")
+        elif user == "what can you do":
+            print("Bot: I can chat with you and answer simple questions!")
+        elif user == "thank you":
+            print("Bot: You're welcome! 😊")
+        elif user == "exit":
+            print("Bot: Bye! Have a great day 👋")
+            break
+        else:
+            print("Bot: Hmm... I didn't get that. Try something else!")
+
+chatbot()
